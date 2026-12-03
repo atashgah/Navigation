@@ -1,4 +1,5 @@
 "# Navigation" 
+
 YouTube Videos:
    https://www.youtube.com/channel/UC7tTYQfFaScPcrtgCBwaklQ
 
@@ -9,6 +10,4 @@ References:
 4- ESA Navipedia: Ionospheric Delay — code / phase signs and first-order frequency dependence.
 5- Federal Aviation Administration: WAAS and GBAS — augmentation architectures.
 
-<img width="3926" height="472" alt="image" src="https://github.com/user-attachments/assets/2f0d68c9-1c03-4dc6-b6d7-0e1276615ac7" />
-
-
+ 
