@@ -1,0 +1,1 @@
+Open `L3_Time_Derivatives_Earth_Model.ipynb` in JupyterLab and use Run All. The notebook imports the reusable implementation from `python/l3_earth_model_demo.py`.
