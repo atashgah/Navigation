@@ -75,6 +75,26 @@ The MATLAB main script creates equivalent animated plots.
 - Numerical finite-difference check of the DCM derivative.
 - Numerical verification of the transport-theorem relation.
 
-## Scope note
+📖 References
+1.	Noureldin, A., Karamat, T. B., & Georgy, J. (2013). Fundamentals of Inertial Navigation, Satellite-based Positioning and their Integration. Springer.
+2.	Kaplan, E. D., & Hegarty, C. J. (2006). Understanding GPS/GNSS: Principles and Applications. Artech House.
 
-The lecture title slide mentions “ML Based Enhancement”, but the supplied lecture content does not define an ML model, dataset, or training objective. No ML algorithm is invented here. The package implements the mathematical and Earth-model topics actually specified in the slides. The lecture also distinguishes terrain, geoid, and ellipsoid and states `h = H + N`; the code keeps these height definitions explicit rather than treating them as interchangeable.
+👨‍🏫 Instructor
+Dr. M. A. Amiri Atashgah
+Research and Educational Interests:
+•	Navigation and Localization
+•	GNSS / GPS and INS
+•	Sensor Fusion
+•	Aerospace Systems
+•	Robotics and Autonomous Systems
+•	Control and Path Planning
+•	Machine Learning and Artificial Intelligence
+
+📌 License
+These materials are provided for educational and research purposes. Please acknowledge the original author when using or redistributing the materials.
+
+________________________________________
+⭐ If you find these materials useful, please Star this repository and subscribe to the YouTube channel.
+Learn • Simulate • Implement • Innovate
+
+
