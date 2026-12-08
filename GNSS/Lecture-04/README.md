@@ -1,40 +1,84 @@
-# GNSS Lecture 4 — GPS Observables
+🛰️ GNSS – Lecture 04: Satellite Positioning and Navigation Algorithms
+Welcome to Lecture 04 of the GNSS Course, part of the Navigation educational series developed by Dr. M. A. Amiri Atashgah.
+This lecture explores the mathematical and computational foundations of satellite-based positioning, GNSS measurements, and navigation solutions.
 
-## Files
-- `GNSS_L4_Observables.m` — integrated MATLAB implementation of pseudorange least-squares positioning, carrier-phase ambiguity, Doppler/range-rate, animated observable histories, and a call to the 3D constellation function.
-- `GNSS_L4_3D_Constellation.m` — standalone MATLAB function for an animated 3D Earth / 24-satellite / receiver scene.
-- `GNSS_L4_Observables.ipynb` — Jupyter implementation with inline 2D and 3D animations.
+📚 Lecture Contents
+•	GNSS Positioning Principles
+•	Satellite–Receiver Geometry
+•	Pseudorange Measurements
+•	Carrier-Phase Measurements
+•	Satellite and Receiver Clock Errors
+•	GNSS Observation Models
+•	Navigation Equations
+•	Least-Squares Position Estimation
+•	Position, Velocity and Time (PVT) Solutions
+•	Dilution of Precision (DOP)
+•	Positioning Accuracy and Error Sources
 
-## Run
-### MATLAB
-Place both MATLAB files in the same folder and add that folder to the MATLAB path. Open `GNSS_L4_Observables.m` and press **Run**. It creates the animated 2D observable histories and calls `GNSS_L4_3D_Constellation()` for the 3D scene.
+📂 Repository Contents
+This directory contains supplementary educational and computational materials.
+Material	Description
+PDF Slides	Lecture presentation
+PowerPoint	Editable presentation slides
+Python / Jupyter	Numerical examples and simulations
+MATLAB	GNSS positioning algorithms
+Figures & Animations	Graphical demonstrations and visualizations
+Please refer to the available files in this directory.
 
-You can also run the 3D visualization independently by typing `GNSS_L4_3D_Constellation` in the MATLAB Command Window. It animates 24 illustrative satellites in six circular orbital planes, a receiver rotating with Earth, orbital trails, and line-of-sight links for satellites above a 5-degree elevation mask.
+💻 Practical Implementation
+Python / Jupyter
+•	GNSS measurement simulations
+•	Satellite geometry visualization
+•	Pseudorange modeling
+•	Least-squares positioning
+•	DOP calculation and visualization
+•	Positioning error analysis
+MATLAB
+•	GNSS mathematical modeling
+•	Satellite–receiver distance computation
+•	Position estimation algorithms
+•	Numerical least-squares solutions
+•	Positioning accuracy assessment
 
-To export the 3D animation as MP4, set `recordVideo = true` near the end of `GNSS_L4_3D_Constellation.m`. The MATLAB installation must support the MPEG-4 `VideoWriter` profile.
+🎯 Learning Objectives
+After completing this lecture, students should be able to:
+1.	Understand the mathematical principles of GNSS positioning.
+2.	Interpret pseudorange and carrier-phase observations.
+3.	Formulate satellite navigation observation equations.
+4.	Estimate receiver position using least-squares methods.
+5.	Evaluate satellite geometry using DOP parameters.
+6.	Analyze major GNSS positioning error sources.
+7.	Implement basic GNSS positioning algorithms using MATLAB and Python.
+   
+🎥 YouTube Lecture
+Watch the corresponding lecture and additional educational materials:
+📺 Education, Science & Technology – YouTube
+Topics covered throughout the channel include:
+•	GPS / GNSS
+•	Inertial Navigation Systems (INS)
+•	Integrated Navigation and Sensor Fusion
+•	Robotics and Localization
+•	Aerospace Guidance, Navigation and Control
+•	Machine Learning and Artificial Intelligence
 
-MATLAB R2019b or later is recommended for the integrated script (`tiledlayout`, `vecnorm`, and graphics features).
+📖 References
+1.	Noureldin, A., Karamat, T. B., & Georgy, J. (2013). Fundamentals of Inertial Navigation, Satellite-based Positioning and their Integration. Springer.
+2.	Kaplan, E. D., & Hegarty, C. J. (2006). Understanding GPS/GNSS: Principles and Applications. Artech House.
+   
+👨‍🏫 Instructor
+Dr. M. A. Amiri Atashgah
+Research Interests:
+•	Navigation and Localization
+•	GNSS / GPS and INS
+•	Sensor Fusion
+•	Aerospace Systems
+•	Robotics and Autonomous Systems
+•	Control and Path Planning
+•	Machine Learning and Artificial Intelligence
 
-### Python / Jupyter
-Install the basic packages:
-```bash
-python -m pip install numpy matplotlib jupyter
-```
-Open the notebook with:
-```bash
-jupyter lab
-```
-Run all cells. The animations are rendered inline as HTML/JavaScript.
+📌 License
+These materials are provided for educational and research purposes. Please acknowledge the original author when using or redistributing the materials.
+________________________________________
+⭐ If you find these materials useful, please star the repository and subscribe to the YouTube channel.
+Learn • Simulate • Implement • Innovate
 
-## Model conventions
-Code pseudorange:
-`rho = r + c*dt_receiver - c*dt_satellite + I + T + noise`
-
-Carrier phase expressed in meters:
-`Phi = r + c*dt_receiver - c*dt_satellite - I + T + lambda*N + noise`
-
-Doppler:
-`f_D = -range_rate/lambda`
-
-## Simulation scope
-All measurements and satellite states are synthetic. The 3D MATLAB scene uses simplified circular Keplerian orbits and a spherical Earth; it is not an operational GPS constellation model and does not read broadcast ephemerides or RINEX observations. The Python notebook uses its own synthetic illustration.
