@@ -76,3 +76,25 @@ You can place these files in a folder such as `Lecture-02-Reference-Frames/` in 
 The extra `Animation_Graph_Tests/` folder contains a second Jupyter notebook, a standalone Python generator, a MATLAB animation/graph script, pytest checks, and ready-made PNG/GIF outputs. These are additional teaching examples and do not replace the original lecture implementation.
 
 See `Animation_Graph_Tests/README.md` for execution instructions. The Python script creates animations for ECI/ECEF rotation and body attitude relative to ENU, plus graphs for rotation-matrix elements, small-angle approximation error, DCM quality, ECEF/ENU geometry, and vector components in ECEF.
+
+📖 References
+1.	Noureldin, A., Karamat, T. B., & Georgy, J. (2013). Fundamentals of Inertial Navigation, Satellite-based Positioning and their Integration. Springer.
+2.	Kaplan, E. D., & Hegarty, C. J. (2006). Understanding GPS/GNSS: Principles and Applications. Artech House.
+
+👨‍🏫 Instructor
+Dr. M. A. Amiri Atashgah
+Research and Educational Interests:
+•	Navigation and Localization
+•	GNSS / GPS and INS
+•	Sensor Fusion
+•	Aerospace Systems
+•	Robotics and Autonomous Systems
+•	Control and Path Planning
+•	Machine Learning and Artificial Intelligence
+
+📌 License
+These materials are provided for educational and research purposes. Please acknowledge the original author when using or redistributing the materials.
+
+________________________________________
+⭐ If you find these materials useful, please Star this repository and subscribe to the YouTube channel.
+Learn • Simulate • Implement • Innovate
