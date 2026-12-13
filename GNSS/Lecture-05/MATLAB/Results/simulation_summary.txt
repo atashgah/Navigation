@@ -1,0 +1,12 @@
+GPS / GNSS Lecture 5 simulation summary
+======================================
+Epochs: 750
+Mean visible satellites: 7.00
+Mean PDOP: 1.840
+L1 3D RMS position error: 25.176 m
+Ionosphere-free 3D RMS position error: 12.348 m
+Acquisition Doppler: true 1750.0 Hz, estimated 1750.0 Hz
+Acquisition code phase: true 153.25 chips, estimated 153.25 chips
+
+Model notes: nominal 24-slot circular-orbit constellation; simplified atmosphere;
+synthetic clock/orbit residuals; GPS L1 C/A PRN acquisition at complex baseband.

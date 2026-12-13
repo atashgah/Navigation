@@ -1,0 +1,15 @@
+GPS / GNSS Lecture 5 simulation summary
+======================================
+epochs: 750
+mean_visible_satellites: 7.0
+mean_PDOP: 1.8399351263440031
+L1_3D_RMS_m: 24.47432401069272
+IF_3D_RMS_m: 12.34583512326923
+acquisition_true_doppler_Hz: 1750.0
+acquisition_estimated_doppler_Hz: 1750.0
+acquisition_true_code_phase_chips: 153.25
+acquisition_estimated_code_phase_chips: 153.25
+acquisition_peak_to_mean: 40.75662600743051
+
+Model notes: nominal 24-slot circular-orbit constellation; simplified atmosphere;
+synthetic clock/orbit residuals; GPS L1 C/A PRN acquisition at complex baseband.
